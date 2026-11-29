@@ -9,7 +9,7 @@ for i in range(1, num+1):
     print(i)  
 
 #Print 10 to 1 number
-for i in range(10, 0, -1):
+for i in range(10, 0, -2):
     print(i)
 
 

@@ -18,3 +18,12 @@ final_amount = amount - discount
 
 print('Discount:',discount)
 print('Final_amount:',final_amount)
+
+
+
+
+
+
+
+
+

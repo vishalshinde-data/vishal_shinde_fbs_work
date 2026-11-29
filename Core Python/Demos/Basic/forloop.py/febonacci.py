@@ -9,4 +9,3 @@ for i in range(num):
     a = b
     b = c
 
-
