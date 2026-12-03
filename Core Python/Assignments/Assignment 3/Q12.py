@@ -12,8 +12,7 @@ while(temp > 0):
 if(rev == num):
     print("The number is palindrome")
 else:
-    print("The number is not polindrome")        
-
+    print("The number is not palindrome")        
 
 
 

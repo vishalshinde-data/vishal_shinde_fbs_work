@@ -1,4 +1,4 @@
-# Write a program to reverse three digit number.
+#Write a program to reverse three digit number.
 
 num = int(input('Enter the three digit number:'))
 
@@ -13,5 +13,8 @@ c = num % 10
 reverse = a * 100 + b * 10 + c
 
 print("Reverse number:", reverse)
+
+
+
 
 

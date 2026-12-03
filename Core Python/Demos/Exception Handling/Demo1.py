@@ -7,4 +7,8 @@ except ZeroDivisionError as e:
 except ValueError as v:
     print(f"Value error {v}")
 except Exception as e:
-    print(f"Exception {e}")            
+    print(f"Exception {e}")     
+else:
+    print("I am in else block")           
+finally:
+    print("I am in finally block")
