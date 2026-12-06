@@ -25,3 +25,20 @@ num=num//10
 
 sum=d1+d2+d3
 print(f'The addition of {d1},{d2},{d3} is {sum}')
+
+
+
+
+num=967
+
+d1=num%10
+num=num//10
+
+d2=num%10
+num=num//10
+
+d3=num%10
+num=num//10
+
+sum=d1+d2+d3
+print(f'The addition of {d1},{d2},{d3} is {sum}')
