@@ -10,3 +10,5 @@ if(sum == num):
     print('The number is perfect number')
 else:
     print('The number is not perfect number')    
+
+

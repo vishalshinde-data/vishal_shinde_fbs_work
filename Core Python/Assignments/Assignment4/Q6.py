@@ -13,4 +13,3 @@ else:
     print('Not prime number')        
 
 
-
