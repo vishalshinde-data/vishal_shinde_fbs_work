@@ -11,4 +11,4 @@ elif(units <= 300):
 else:
     charges = units * 0.30
 
-final_charges = 
+# final_charges = 
