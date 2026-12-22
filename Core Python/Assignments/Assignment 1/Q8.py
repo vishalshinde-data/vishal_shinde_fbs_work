@@ -12,4 +12,3 @@ print(f"years:{years}, weeks:{weeks}, days:{days}.")
 
 
 
-
