@@ -19,5 +19,3 @@ class Employee:
 
 e1 = Employee()
 e2 = Employee()
-print(f"id e1 = {id(e1)}")
-print(f"id e1 = {id(e2)}")        
