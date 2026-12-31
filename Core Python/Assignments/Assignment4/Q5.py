@@ -1,6 +1,6 @@
 #WAP to print fibonacci series upto n.
 
-num = int(input('enter the number:'))
+num = int(input("enter the number:"))
 a = -1
 b = 1
 
